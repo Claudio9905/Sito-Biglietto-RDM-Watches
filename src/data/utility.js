@@ -1,5 +1,5 @@
 import imageProfile from "../assets/imageProfile.png";
-import FirstImageSlide from "../assets/NewBannerprofile.jpeg";
+import FirstImageSlide from "../assets/NewBannerProfile.jpeg";
 import SecondImageSlide from "../assets/imageProfile.png";
 import ThirdImageSlide from "../assets/imageProfile2.png";
 
