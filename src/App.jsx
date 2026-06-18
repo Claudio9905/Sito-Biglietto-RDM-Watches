@@ -1,5 +1,5 @@
 import "./App.css";
-import { useState } from "react";
+// import { useState } from "react";
 import {
   CookieBanner,
   CookiePreferencesPanel,
@@ -12,15 +12,15 @@ import IntroCard from "./components/IntroCard";
 import { BrowserRouter, Routes, Route } from "react-router-dom";
 
 function App() {
-  const [isPanelOpen, setIsPanelOpen] = useState(false);
+  // const [isPanelOpen, setIsPanelOpen] = useState(false);
 
   return (
     <>
-      <CookieBanner showCustomizePanel={() => setIsPanelOpen(true)} />
+      {/* <CookieBanner showCustomizePanel={() => setIsPanelOpen(true)} />
       <CookiePreferencesPanel
         isOpen={isPanelOpen}
         onClose={() => setIsPanelOpen(false)}
-      />
+      /> */}
       <main>
         <BrowserRouter>
           <Routes>

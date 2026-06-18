@@ -1,5 +1,5 @@
 import imageProfile from "../assets/imageProfile.png";
-import FirstImageSlide from "../assets/banner_about_us_mobile.jpg";
+import FirstImageSlide from "../assets/NewBannerprofile.jpeg";
 import SecondImageSlide from "../assets/imageProfile.png";
 import ThirdImageSlide from "../assets/imageProfile2.png";
 
@@ -32,17 +32,17 @@ export default infoSocial;
 export const imgCarouselProfile = [
   {
     image: ThirdImageSlide,
-    h1: "Dove il tempo incontra l’eccellenza",
-    p: "RDM Watches nasce nel cuore di Napoli, guidata da Raffaele",
+    h1: "Orologi selezionati con cura",
+    p: "RDM Watches nasce a Napoli e offre orologi scelti personalmente da Raffaele, con attenzione e competenza.",
   },
   {
     image: FirstImageSlide,
-    h1: "Passione, competenza, autenticità",
-    p: "Ogni orologio è scelto con occhio esperto, garantendo solo pezzi autentici e di valore.",
+    h1: "Solo orologi originali e affidabili",
+    p: "Ogni modello viene controllato e valutato con esperienza, per garantire autenticità e qualità reale.",
   },
   {
     image: SecondImageSlide,
-    h1: "La firma di un professionista",
-    p: "Con professionalità e trasparenza, Raffaele assicura sicurezza totale: dalla scelta alla consegna assicurata.",
+    h1: "Professionalità in ogni passaggio",
+    p: "Dalla scelta alla consegna assicurata, Raffaele segue ogni cliente con trasparenza e serietà.",
   },
 ];
